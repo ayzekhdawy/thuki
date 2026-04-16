@@ -206,6 +206,14 @@ See [docs/commands.md](docs/commands.md) for the full slash command reference.
 
 Contributions are welcome! Read [CONTRIBUTING.md](CONTRIBUTING.md) to get started. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
+## Windows Port
+
+[ThukiWin](https://github.com/ayzekhdawy/thukiwin) is a Windows port of Thuki that brings the same floating AI secretary experience to Windows 10/11. It uses native Win32 APIs for the global hotkey (double-tap Ctrl), screen capture (GDI BitBlt), and overlay window — no Accessibility or Screen Recording permissions needed.
+
+Additional features in the Windows port:
+
+- **Read Aloud (TTS):** click the speaker button on any message to have it read aloud using Microsoft Edge TTS voices, with hundreds of voices in dozens of languages to choose from. Note: TTS sends text to Microsoft servers for synthesis.
+
 ## Author
 
 Reach out to [Logan](https://x.com/quiet_node) on X with questions or feedback.
